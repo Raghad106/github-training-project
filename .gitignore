@@ -1,0 +1,6 @@
+*.bin
+*.gguf
+*.tflite
+*.task
+*.ot
+app/src/main/assets/
